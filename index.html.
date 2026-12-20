@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Linux Freight is an independent Linux distribution project based on Kali Linux.">
+  <title>Linux Freight — Official Website</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #080d18;
+      color: #eef4ff;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 25px 8%;
+      border-bottom: 1px solid #26334b;
+      font-weight: bold;
+      letter-spacing: 3px;
+      color: #65aaff;
+    }
+    main {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+    }
+    h1 {
+      font-size: clamp(42px, 9vw, 85px);
+      margin: 0;
+      letter-spacing: 5px;
+      color: #65aaff;
+    }
+    p {
+      color: #aab9d1;
+      line-height: 1.7;
+      max-width: 600px;
+    }
+    .tag {
+      border: 1px solid #367cc9;
+      padding: 9px 16px;
+      border-radius: 30px;
+      color: #78b7ff;
+      margin: 25px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #71819a;
+      border-top: 1px solid #26334b;
+    }
+  </style>
+</head>
+<body>
+  <header>LINUX FREIGHT</header>
+  <main>
+    <div class="tag">INDEPENDENT LINUX PROJECT</div>
+    <h1>LINUX FREIGHT</h1>
+    <p>Your system. Your environment. Your freedom.</p>
+    <p>
+      Linux Freight is an independent Linux distribution
+      project based on Kali Linux.
+      Currently under development.
+    </p>
+    <div class="tag">COMING SOON</div>
+  </main>
+  <footer>© 2026 Linux Freight Project</footer>
+</body>
+</html>
